@@ -13,5 +13,9 @@ This is a beginner-friendly **Python Command Line Quiz App** that tests your bas
 ## 🛠 Technologies Used
 
 - Python 3.x
+
+## How to Run
+
 ```bash
-python quiz.py
+python Task.py
+```
